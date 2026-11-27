@@ -10951,14 +10951,14 @@
 }
 
 @article{metis,
-  author  = {Karypis, George and Kumar, Vipin},
-  year    = {1999},
-  month   = {01},
-  pages   = {},
-  title   = {Kumar, V.: A Fast and High Quality Multilevel Scheme for Partitioning Irregular Graphs. SIAM Journal on Scientific Computing 20(1), 359-392},
-  volume  = {20},
-  journal = {Siam Journal on Scientific Computing},
-  doi     = {10.1137/S1064827595287997}
+  title={A fast and high quality multilevel scheme for partitioning irregular graphs},
+  author={Karypis, George and Kumar, Vipin},
+  journal={SIAM Journal on scientific Computing},
+  volume={20},
+  number={1},
+  pages={359--392},
+  year={1998},
+  publisher={SIAM}
 }
 
 @inproceedings{distributed-memory-spmm,
@@ -16567,10 +16567,12 @@ series = {ISCA '25}
 }
 
 @misc{graphbff2026,
-  title={Billion-scale graph foundation models},
+  title={Billion-Scale Graph Foundation Models},
   author={Bechler-Speicher, Maya and Gottlieb, Yoel and Isakov, Andrey and Abensur, David and Tavory, Ami and Haimovich, Daniel and Guy, Ido and Weinsberg, Udi},
-  journal={arXiv preprint arXiv:2602.04768},
-  year={2026}
+  year={2026},
+  eprint={2602.04768},
+  archiveprefix={arXiv},
+  primaryclass={cs.LG}
 }
 
 @inproceedings{arnab2021vivit,
@@ -16607,18 +16609,29 @@ series = {ISCA '25}
   organization={IEEE}
 }
 
-@misc{lin2026dac,
-  title={Scalable and Adaptive Parallel Training of Graph Transformer on Large Graphs},
-  author={Lin, Jun-Liang and Madduri, Kamesh and Kandemir, Mahmut Taylan},
-  booktitle={Proceedings of the 63rd ACM/IEEE Design Automation Conference},
-  pages={1--7},
-  year={2026}
+@inproceedings{lin2026dac,
+author = {Lin, Jun-Liang and Madduri, Kamesh and Kandemir, Mahmut Taylan},
+title = {Scalable and Adaptive Parallel Training of Graph Transformer on Large Graphs},
+year = {2026},
+isbn = {9798400722547},
+publisher = {Association for Computing Machinery},
+address = {New York, NY, USA},
+url = {https://doi.org/10.1145/3770743.3804417},
+doi = {10.1145/3770743.3804417},
+booktitle = {Proceedings of the 63rd ACM/IEEE Design Automation Conference},
+articleno = {252},
+numpages = {7},
+location = {Long Beach, CA, USA},
+series = {DAC '26}
 }
+
 @misc{jacobs2023ulysses,
-  title={Deepspeed ulysses: System optimizations for enabling training of extreme long sequence transformer models},
+  title={{DeepSpeed Ulysses}: System Optimizations for Enabling Training of Extreme Long Sequence Transformer Models},
   author={Jacobs, Sam Ade and Tanaka, Masahiro and Zhang, Chengming and Zhang, Minjia and Song, Shuaiwen Leon and Rajbhandari, Samyam and He, Yuxiong},
-  journal={arXiv preprint arXiv:2309.14509},
-  year={2023}
+  year={2023},
+  eprint={2309.14509},
+  archiveprefix={arXiv},
+  primaryclass={cs.LG}
 }
 
 @inproceedings{dao2024flashattention2,
@@ -16647,10 +16660,12 @@ series = {ISCA '25}
 }
 
 @misc{deepseek2025v32,
-  title={Deepseek-v3. 2: Pushing the frontier of open large language models},
+  title={{DeepSeek-V3.2}: Pushing the Frontier of Open Large Language Models},
   author={Liu, Aixin and Mei, Aoxue and Lin, Bangcai and Xue, Bing and Wang, Bingxuan and Xu, Bingzheng and Wu, Bochao and Zhang, Bowei and Lin, Chaofan and Dong, Chen and others},
-  journal={arXiv preprint arXiv:2512.02556},
-  year={2025}
+  year={2025},
+  eprint={2512.02556},
+  archiveprefix={arXiv},
+  primaryclass={cs.CL}
 }
 
 @inproceedings{pang2024rode,
@@ -16671,7 +16686,7 @@ series = {ISCA '25}
 }
 
 @inproceedings{rahman2021fusedmm,
-  title={Fusedmm: A unified sddmm-spmm kernel for graph embedding and graph neural networks},
+  title={{FusedMM}: A Unified {SDDMM-SpMM} Kernel for Graph Embedding and Graph Neural Networks},
   author={Rahman, Md Khaledur and Sujon, Majedul Haque and Azad, Ariful},
   booktitle={2021 IEEE International Parallel and Distributed Processing Symposium (IPDPS)},
   pages={256--266},
@@ -16760,4 +16775,69 @@ series = {ISCA '25}
   author={Shchur, Oleksandr and Mumme, Maximilian and Bojchevski, Aleksandar and G{\"u}nnemann, Stephan},
   journal={arXiv preprint arXiv:1811.05868},
   year={2018}
+}
+
+@inproceedings{bharadwaj2022distributed,
+  author    = {Bharadwaj, Vivek and Bulu{\c{c}}, Aydin and Demmel, James},
+  title     = {Distributed-Memory Sparse Kernels for Machine Learning},
+  booktitle = {2022 IEEE International Parallel and Distributed Processing Symposium (IPDPS)},
+  year      = {2022},
+  pages     = {47--58},
+  note      = {arXiv:2203.07673}
+}
+
+@misc{fang2024usp,
+  title         = {{USP}: A Unified Sequence Parallelism Approach for Long Context Generative {AI}},
+  author        = {Jiarui Fang and Shangchun Zhao},
+  year          = {2024},
+  eprint        = {2405.07719},
+  archiveprefix = {arXiv},
+  primaryclass  = {cs.LG}
+}
+
+@misc{gu2024loongtrain,
+  title         = {{LoongTrain}: Efficient Training of Long-Sequence {LLMs} with Head-Context Parallelism},
+  author        = {Diandian Gu and Peng Sun and Qinghao Hu and Ting Huang and Xun Chen and Yingtong Xiong and Guoteng Wang and Qiaoling Chen and Shangchun Zhao and Jiarui Fang and Yonggang Wen and Tianwei Zhang and Xin Jin and Xuanzhe Liu},
+  year          = {2024},
+  eprint        = {2406.18485},
+  archiveprefix = {arXiv},
+  primaryclass  = {cs.DC}
+}
+
+@misc{chen2025mesh,
+  title         = {{Mesh-Attention}: A New Communication-Efficient Distributed Attention with Improved Data Locality},
+  author        = {Sirui Chen and Jingji Chen and Siqi Zhu and Ziheng Jiang and Yanghua Peng and Xuehai Qian},
+  year          = {2025},
+  eprint        = {2512.20968},
+  archiveprefix = {arXiv},
+  primaryclass  = {cs.DC}
+}
+
+@inproceedings{qiao2026megagraph,
+  author    = {Qiao, Tong and Zhou, Ao and Qi, Yingjie and Hu, Chunming and Yang, Jianlei},
+  title     = {{MegaGraph}: Towards Efficient Training of Large-Scale Graph Transformers with Automated Hybrid Parallelism},
+  booktitle = {2026 IEEE International Conference on Computer Design (ICCD)},
+  year      = {2026},
+  eprint        = {2609.34420},
+  archiveprefix = {arXiv},
+  primaryclass  = {cs.LG}
+}
+
+@inproceedings{li2025fused3s,
+  author    = {Li, Zitong and Chandramowlishwaran, Aparna},
+  title     = {{Fused3S}: Fast Sparse Attention on Tensor Cores},
+  booktitle = {Proceedings of the 39th ACM International Conference on Supercomputing},
+  pages     = {104--118},
+  year      = {2025},
+  doi       = {10.1145/3721145.3730430}
+}
+
+@inproceedings{buluc2008hypersparse,
+  author    = {Bulu{\c{c}}, Ayd{\i}n and Gilbert, John R.},
+  title     = {On the Representation and Multiplication of Hypersparse Matrices},
+  booktitle = {2008 IEEE International Symposium on Parallel and Distributed Processing (IPDPS)},
+  pages     = {1--11},
+  year      = {2008},
+  publisher = {IEEE},
+  doi       = {10.1109/IPDPS.2008.4536313}
 }
